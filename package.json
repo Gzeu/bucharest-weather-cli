@@ -133,7 +133,7 @@
   },
   "devDependencies": {
     "@types/node": "^20.16.10",
-    "@types/jest": "^29.5.13",
+    "@types/jest": "^30.0.0",
     "@types/inquirer": "^9.0.7",
     "@types/uuid": "^10.0.0",
     "@types/nodemailer": "^6.4.19",
